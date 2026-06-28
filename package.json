@@ -1,0 +1,22 @@
+{
+  "name": "subjectprojection",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "vite",
+    "start:backend": "mvn -f backend/pom.xml spring-boot:run",
+    "start:frontend": "vite",
+    "start:attendance": "vite --config vite.attendance.config.mjs",
+    "build:frontend": "vite build && vite build --config vite.attendance.config.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "vue": "^3.5.38"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.7",
+    "vite": "^8.0.16"
+  }
+}
