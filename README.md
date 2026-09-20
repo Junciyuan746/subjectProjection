@@ -1,6 +1,6 @@
 # 图书馆研讨间预约系统（前后端分离）
 
-一个最小可运行的 Reader/Admin 双角色预约系统示例。
+一个最小可运行的 Reader/Admin 双角色预约系统示例。为我的高三课程设计而制作
 
 ## 技术实现
 - 后端：Spring Boot 3 + Spring Security + Spring Data JPA
